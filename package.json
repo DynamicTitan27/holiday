@@ -1,0 +1,8 @@
+{
+  "name": "faculty-leave-portal",
+  "dependencies": {
+    "cors": "*",
+    "express": "*",
+    "mongoose": "*"
+  }
+}

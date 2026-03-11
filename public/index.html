@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Faculty Leave Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Faculty Leave Portal</h2>
+  <form id="f">
+    <input id="fid" placeholder="Faculty ID" required>
+    <div class="radios">
+      <label><input type="radio" name="lt" value="Sick Leave" required> Sick</label>
+      <label><input type="radio" name="lt" value="Casual Leave"> Casual</label>
+      <label><input type="radio" name="lt" value="Earned Leave"> Earned</label>
+    </div>
+    <input type="date" id="sd" required>
+    <input type="date" id="ed" required>
+    <textarea id="r" placeholder="Reason" required></textarea>
+    <div><span id="td"></span></div>
+    <button>Apply for Leave</button>
+  </form>
+  <table id="th"></table>
+  <script src="script.js"></script>
+</body>
+</html>
